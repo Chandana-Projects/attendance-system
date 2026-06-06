@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('../images/bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* DARK OVERLAY */
+.overlay {
+    background: rgba(26, 25, 25, 0.848);
+    min-height: auto;
+    padding: 10px 10px 0 10px;
+
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding-top: 20px;
+    color: white;
+}
+
+.logo {
+    width: 60px;
+}
+
+.title h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.title p {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* LOGIN BOX (GLASS EFFECT) */
+.login-box {
+    width: 320px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+
+    text-align: center;
+    color: white;
+}
+
+.login-box input,
+.login-box select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background: #3498db;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #2980b9;
+}
+#loginDate {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: none;
+}
+#subject {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+.dashboard-title {
+    margin-bottom: 10px;
+}
+.dashboard-title {
+    text-align: center;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 5px 0 10px 0;
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+.container {
+    margin-top: 5px;
+}
+.dashboard-title {
+    text-align: center;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 5px 0 10px 0;
+}
+#reportArea{
+    display:block !important;
+    visibility:visible !important;
+}
