@@ -213,17 +213,26 @@ The system performs all calculations automatically whenever attendance is record
 
 # 📸 Screenshots
 
-Add screenshots of:
+<img width="1085" height="531" alt="image" src="https://github.com/user-attachments/assets/c0e53766-cfd9-4597-be3f-1250fa95f7ba" />
+<img width="1115" height="507" alt="image" src="https://github.com/user-attachments/assets/4b859ffb-8ac1-4b4d-9c66-e45152a29a10" />
+<img width="1112" height="507" alt="image" src="https://github.com/user-attachments/assets/dc8f490d-2a5f-4b50-b0d3-6f8dae931a86" />
+<img width="1036" height="562" alt="image" src="https://github.com/user-attachments/assets/77ebaf09-c5a2-4665-8c69-9bf68f675bab" />
+<img width="1140" height="602" alt="image" src="https://github.com/user-attachments/assets/652fe851-3d86-48f6-9a60-5b30ffdf771b" />
+<img width="1117" height="552" alt="image" src="https://github.com/user-attachments/assets/042e4bba-5bb6-43a8-882c-6c1a99c452b5" />
+<img width="787" height="391" alt="image" src="https://github.com/user-attachments/assets/56297f76-358e-456d-a568-cf2bae411f98" />
+<img width="906" height="450" alt="image" src="https://github.com/user-attachments/assets/81606343-8f0e-428c-80ad-5acf26123877" />
+<img width="917" height="471" alt="image" src="https://github.com/user-attachments/assets/462721f3-4803-4cb7-823b-e4bffadf7ff5" />
+<img width="1081" height="617" alt="image" src="https://github.com/user-attachments/assets/ea0acd1c-74a6-4088-8284-68bcb203ec6f" />
 
-- Login Page
-- Admin Dashboard
-- Teacher Dashboard
-- Take Attendance Page
-- Student List
-- Student Report
-- Low Attendance Report
-- High Attendance Report
-- PDF Report
+
+
+
+
+
+
+
+
+
 
 ---
 
